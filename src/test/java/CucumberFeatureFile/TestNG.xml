@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="testSuite">
+<!-- 
+<listeners>
+      <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+      <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+  </listeners> -->
+<test name="BDDTest" >
+<parameter name="Browser" value="Edge" />   
+<classes>
+	<class name="testRunner.Runner"></class>
+<!-- 	<class name="testRunner.Runner1"></class> -->
+
+</classes>
+
+
+</test>
+
+<!-- <test name="BDDTest1" >
+	<parameter name="Browser" value="Edge" />
+<classes>
+	<class name="testRunner.Runner"></class>
+	<class name="testRunner.Runner1"></class>
+
+</classes>
+</test> -->
+</suite>
