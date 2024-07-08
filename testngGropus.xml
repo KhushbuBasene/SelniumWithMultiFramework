@@ -13,9 +13,9 @@
     </classes>
   </test> <!-- Test -->
   
-    <test thread-count="5" name="AOS_Inventory">
+ <!--   <test thread-count="5" name="AOS_Inventory">
     <classes>
       <class name="TestNG.ClassInventory"/>
     </classes>
-  </test> <!-- Test -->
-</suite> <!-- Suite -->
+  </test>  -->
+</suite> <!-- Suite --> 

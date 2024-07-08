@@ -1,47 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results retried="2" ignored="1" total="6" passed="1" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-05-28T21:42:42 IST" name="Default suite" finished-at="2024-05-28T21:42:45 IST" duration-ms="3418">
+  <suite started-at="2024-07-03T17:05:38 IST" name="Suite" finished-at="2024-07-03T17:06:16 IST" duration-ms="38495">
     <groups>
-      <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:CucumberRunner.TestFailedRunner@5e2c3d18]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
-      </group> <!-- cucumber -->
     </groups>
-    <test started-at="2024-05-28T21:42:42 IST" name="Default test" finished-at="2024-05-28T21:42:45 IST" duration-ms="3418">
-      <class name="CucumberRunner.TestFailedRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:CucumberRunner.TestFailedRunner@5e2c3d18]" started-at="2024-05-28T21:42:42 IST" name="setUpClass" finished-at="2024-05-28T21:42:42 IST" duration-ms="546" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@11ee02f8]]>
-              </value>
-            </param>
-          </params>
+    <test started-at="2024-07-03T17:05:38 IST" name="TestNGPageObjectModel_exe" finished-at="2024-07-03T17:06:16 IST" duration-ms="38495">
+      <class name="PageObjectModel.TestClass">
+        <test-method is-config="true" signature="driverInitialization()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:38 IST" name="driverInitialization" finished-at="2024-07-03T17:05:47 IST" duration-ms="8529" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:CucumberRunner.TestFailedRunner@5e2c3d18]" started-at="2024-05-28T21:42:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-05-28T21:42:45 IST" duration-ms="2808" status="PASS">
+        </test-method> <!-- driverInitialization -->
+        <test-method signature="negativeFlow()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:47 IST" name="negativeFlow" finished-at="2024-07-03T17:05:49 IST" duration-ms="2987" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:99)
+at org.testng.Assert.failNotEquals(Assert.java:1037)
+at org.testng.Assert.assertFalse(Assert.java:67)
+at org.testng.Assert.assertFalse(Assert.java:77)
+at PageObjectModel.TestClass.negativeFlow(TestClass.java:63)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeFlow -->
+        <test-method is-config="true" signature="CloseDriver()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:50 IST" name="CloseDriver" finished-at="2024-07-03T17:05:50 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseDriver -->
+        <test-method is-config="true" signature="driverInitialization()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:51 IST" name="driverInitialization" finished-at="2024-07-03T17:05:53 IST" duration-ms="1722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverInitialization -->
+        <test-method retried="true" signature="positiveFlow(java.lang.String,java.lang.String)[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:53 IST" name="positiveFlow" data-provider="ExcelFileRedaer" finished-at="2024-07-03T17:05:54 IST" duration-ms="727" status="SKIP">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <exception class="java.lang.IllegalArgumentException">
+            <message>
+              <![CDATA[Keys to send should be a not null CharSequence]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy15.sendKeys(Unknown Source)
+at PageObjectModel.LoginPage.loginToPage(LoginPage.java:35)
+at PageObjectModel.TestClass.positiveFlow(TestClass.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveFlow -->
+        <test-method is-config="true" signature="CloseDriver()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:54 IST" name="CloseDriver" finished-at="2024-07-03T17:05:54 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseDriver -->
+        <test-method is-config="true" signature="driverInitialization()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:54 IST" name="driverInitialization" finished-at="2024-07-03T17:05:55 IST" duration-ms="1334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverInitialization -->
+        <test-method retried="true" signature="positiveFlow(java.lang.String,java.lang.String)[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:55 IST" name="positiveFlow" data-provider="ExcelFileRedaer" finished-at="2024-07-03T17:05:57 IST" duration-ms="2254" status="SKIP">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <exception class="java.lang.IllegalArgumentException">
+            <message>
+              <![CDATA[Keys to send should be a not null CharSequence]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy15.sendKeys(Unknown Source)
+at PageObjectModel.LoginPage.loginToPage(LoginPage.java:35)
+at PageObjectModel.TestClass.positiveFlow(TestClass.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.retryFailed(TestInvoker.java:213)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:58)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveFlow -->
+        <test-method is-config="true" signature="CloseDriver()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:57 IST" name="CloseDriver" finished-at="2024-07-03T17:05:58 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseDriver -->
+        <test-method is-config="true" signature="driverInitialization()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:58 IST" name="driverInitialization" finished-at="2024-07-03T17:05:59 IST" duration-ms="1719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverInitialization -->
+        <test-method signature="positiveFlow(java.lang.String,java.lang.String)[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:05:59 IST" name="positiveFlow" data-provider="ExcelFileRedaer" finished-at="2024-07-03T17:06:02 IST" duration-ms="2874" status="FAIL">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <exception class="java.lang.IllegalArgumentException">
+            <message>
+              <![CDATA[Keys to send should be a not null CharSequence]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy15.sendKeys(Unknown Source)
+at PageObjectModel.LoginPage.loginToPage(LoginPage.java:35)
+at PageObjectModel.TestClass.positiveFlow(TestClass.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.retryFailed(TestInvoker.java:213)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:58)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positiveFlow -->
+        <test-method is-config="true" signature="CloseDriver()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:06:03 IST" name="CloseDriver" finished-at="2024-07-03T17:06:03 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseDriver -->
+        <test-method is-config="true" signature="driverInitialization()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:06:03 IST" name="driverInitialization" finished-at="2024-07-03T17:06:05 IST" duration-ms="1461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverInitialization -->
+        <test-method signature="positiveFlow(java.lang.String,java.lang.String)[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:06:05 IST" name="positiveFlow" data-provider="ExcelFileRedaer" finished-at="2024-07-03T17:06:16 IST" duration-ms="11739" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["Negative add product flow"]]>
+                <![CDATA[khushbubasene30@gmail.com]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["To add product in ecommerse app"]]>
+                <![CDATA[Selenium@11]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:CucumberRunner.TestFailedRunner@5e2c3d18]" started-at="2024-05-28T21:42:45 IST" name="tearDownClass" finished-at="2024-05-28T21:42:45 IST" duration-ms="36" status="PASS">
+        </test-method> <!-- positiveFlow -->
+        <test-method is-config="true" signature="CloseDriver()[pri:0, instance:PageObjectModel.TestClass@22f31dec]" started-at="2024-07-03T17:06:16 IST" name="CloseDriver" finished-at="2024-07-03T17:06:16 IST" duration-ms="112" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDownClass -->
-      </class> <!-- CucumberRunner.TestFailedRunner -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- CloseDriver -->
+      </class> <!-- PageObjectModel.TestClass -->
+    </test> <!-- TestNGPageObjectModel_exe -->
+  </suite> <!-- Suite -->
 </testng-results>

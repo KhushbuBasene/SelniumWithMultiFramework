@@ -13,7 +13,7 @@ public class HeadlessBrowserConcept {
 	//	WebDriverManager.chromedriver().setup();
 		
 		ChromeOptions options=new ChromeOptions();
-		options.setHeadless(true);//or
+	//	options.setHeadless(true);//or
 		options.addArguments("--headless");
 		
 		WebDriver driver=new ChromeDriver(options);

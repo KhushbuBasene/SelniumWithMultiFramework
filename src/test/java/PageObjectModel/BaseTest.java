@@ -1,6 +1,7 @@
 package PageObjectModel;
 
 import java.awt.Dimension;
+import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
@@ -9,7 +10,10 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Properties;
 
+import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -41,10 +45,10 @@ public class BaseTest extends ExcelUtils {
 		// FileInputStream str=new FileInputStream("path"); this will alos work, as load is expectiong FileReader as well InputStream
 		prop.load(reder);
 		//passing values from jenkins/ cmd directly
-	String Browser=System.getProperty("browser")!=null ? System.getProperty("browser") :prop.getProperty("browser");
-	//	String Browser=prop.getProperty("browser");
+		String Browser=System.getProperty("browser")!=null ? System.getProperty("browser") :prop.getProperty("browser");
+		//String Browser=prop.getProperty("browser");
 		
-	/*	if(Browser.equalsIgnoreCase("chrome"))
+		/*if(Browser.equalsIgnoreCase("chrome"))
 		{
 			
 		}
@@ -112,5 +116,17 @@ public class BaseTest extends ExcelUtils {
 		TypeReference<List<HashMap<String, String>>> typeRef=new TypeReference<List<HashMap<String,String>>>(){};
 		List<HashMap<String,String>> map=maper.readValue(JSONFile, typeRef);
 		return map;
+	}
+	
+	
+	public String getScreenShot(String testcasename, WebDriver driver) throws IOException
+	{
+		
+		TakesScreenshot ts=(TakesScreenshot)driver;
+		File source=ts.getScreenshotAs(OutputType.FILE);
+		File destination=new File(System.getProperty("user.dir")+"//screenshots//"+ testcasename + ".png");
+		FileUtils.copyFile(source, destination);
+		return System.getProperty("user.dir")+"//screenshots//"+ testcasename + ".png";
+		
 	}
 }

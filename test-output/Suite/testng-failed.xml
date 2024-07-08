@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" parallel="methods" name="TestNGPageObjectModel_exe1(failed)">
-    <classes>
-      <class name="PageObjectModel.TestClass">
-        <methods>
-          <include name="CloseDriver"/>
-          <include name="driverInitialization"/>
-          <include name="negativeFlow"/>
-          <include name="positiveFlow" invocation-numbers="0"/>
-        </methods>
-      </class> <!-- PageObjectModel.TestClass -->
-    </classes>
-  </test> <!-- TestNGPageObjectModel_exe1(failed) -->
+  <listeners>
+    <listener class-name="PageObjectModel.MyListerens"/>
+  </listeners>
   <test thread-count="5" parallel="classes" name="TestNGPageObjectModel_exe(failed)">
     <classes>
       <class name="PageObjectModel.TestClass">
@@ -20,7 +11,7 @@
           <include name="CloseDriver"/>
           <include name="driverInitialization"/>
           <include name="negativeFlow"/>
-          <include name="positiveFlow" invocation-numbers="0"/>
+          <include name="positiveFlow" invocation-numbers="0 0 0"/>
         </methods>
       </class> <!-- PageObjectModel.TestClass -->
     </classes>

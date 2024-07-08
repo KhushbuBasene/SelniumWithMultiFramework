@@ -54,3 +54,48 @@ public class Arrays_ForLoop {
 	}
 
 }
+
+
+class arrayConfusion
+{
+
+public static void main(String[] args)
+{
+	int iArr[] = { 100, 200, 300, 400, 500 };
+
+	for (int i = 0; i < 5; i++)
+	{
+		System.out.print(iArr[i]);
+	}
+	
+	System.out.println();
+	
+	//or
+	
+	for (int i = 0; i <=4; i++)
+	{
+		System.out.print(iArr[i]);
+	}
+
+	System.out.println();
+	
+	//or
+	
+	for (int i = 0; i <=iArr.length-1; i++)
+	{
+		System.out.print(iArr[i]);
+	}
+
+	System.out.println();
+	
+	//or
+	
+	for (int i = 0; i <iArr.length; i++)
+	{
+		System.out.print(iArr[i]);
+	}
+
+	System.out.println();
+}
+
+}

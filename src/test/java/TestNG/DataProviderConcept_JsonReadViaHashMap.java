@@ -18,7 +18,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import SeleniumBasics.basePage;
 //import io.github.bonigarcia.wdm.WebDriverManager;
 
-public class DataProviderConcept extends basePage{
+public class DataProviderConcept_JsonReadViaHashMap extends basePage{
 	@Test(dataProvider="dataProvider")
 //	public void SendkeyMethod(String name, String Id) 
 	public void SendkeyMethod(HashMap<String,String> name)

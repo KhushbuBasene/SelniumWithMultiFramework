@@ -253,10 +253,114 @@ public class Programs {
 	        System.out.print(hashset1);   
 	    
 	    }   
-	
+	    
+	    public static void ReverseByAppend()
+	    {
+	    	String input="ABCD"; //o/p: BADC
+	        StringBuilder reversed = new StringBuilder();
+	        
+	        // Append characters in reverse order (BADC)
+	        reversed.append(input.charAt(1));  // B
+	        reversed.append(input.charAt(0));  // A
+	        reversed.append(input.charAt(3));  // D
+	        reversed.append(input.charAt(2));  // C
+	        
+	        System.out.println(reversed);
+	    }
+	    
+	    public static boolean explainLogic(String s1, String s2)
+	    {
+	      
+	    		return s1.contains(s2);//return false
+	       	
+	    }
+	    
+	    public static void append()
+	    {
+	    	String str="ABC5D4";
+	    	//op: ABC111115D11114
+	    	StringBuffer buff=new StringBuffer();
+	    	for(int i=0;i<str.length();i++)
+	    	{
+	    	 char chart=	str.charAt(i);
+	    	 buff.append(chart);
+	    		if(chart=='C')
+	    		{buff.append("11111");
+	    			
+	    		}
+	    		else if(chart=='D')
+	    		{
+	    			buff.append("1111");
+	    		}
+	    		
+	    	}
+	    	
+	    	System.out.println("appended string is: "+buff);
+	    	
+	    }
+	    
+	    public static void appendTwo()
+	    {
+	    	String input="ABC5D4";
+	    	//op: ABC11111D1111
+	    
+	    	 StringBuilder buff = new StringBuilder();
+	         
+	         for (int i = 0; i < input.length(); i++) {
+	             char currentChar = input.charAt(i);
+	             
+	             // Check if current character is a digit
+	             if (Character.isDigit(currentChar)) {
+	                 // Get the numeric value of the digit
+	                 int num = Character.getNumericValue(currentChar);
+	                 
+	                 // Append '1' characters based on the numeric value
+	                 for (int j = 0; j < num; j++) {
+	                	 buff.append('1');
+	                 }
+	             }
+	             else {
+	                 // Append non-digit characters directly
+	            	 buff.append(currentChar);
+	             }
+	    }
+	         System.out.println("appended string is: "+buff);
+	    }
+	    
+	    public static void outPutOfProgram()
+	    {
+
+   	     {  
+   	         for(int i=0; i<2; i++)  
+   	         {  
+   	             System.out.println("Hello");  
+   	         }  
+   	     }  
+   	  
+   	     
+	    	     try  
+	    	     {  
+	    	         int i = 1/0;  
+	    	         System.out.println("i = "+i);  
+	    	     }  
+	    	     catch(Exception e)
+	    	     {System.out.println(e);}  
+	    	/*     catch(ArithmeticException ex)
+	    	     {System.out.println(ex);}   */
+	    	     
+	    	     
+	    	 
+	    }
+	   
 	public static void main(String[] args)
 	{
-		
+		outPutOfProgram();
+		 String s1="foxhole";
+	    	String s2="lefoxho";
+		ReverseByAppend();
+		System.out.println(explainLogic(s1,s2));
+		append();
+		appendTwo();
 		FindEvenOddNumber();
 		ArrayHasMultiple2();
 		FirstAndLastElementOfArray();

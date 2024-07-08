@@ -2,14 +2,14 @@ package SeleniumBasics;
 
 import org.openqa.selenium.WebDriver;
 
-public class ChromeDriver implements WebDriver1{
+public class ChromeDriverP implements WebDriver1{
 
 	public static void main(String[] args) {
 		
-		ChromeDriver driver=new ChromeDriver();
+		ChromeDriverP driver=new ChromeDriverP();
 		driver.WebDrivermethodA();
 		
-		WebDriver1 d=new ChromeDriver();
+		WebDriver1 d=new ChromeDriverP();
 		d.notify(); //webdriver and object class
 		/**	ChromeDriver driver1=new ChromeDriver();
 		driver1.location(); --you will get methods of chromiunDriver class and RemoteWebDriver class and Object class

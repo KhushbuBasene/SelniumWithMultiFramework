@@ -20,7 +20,7 @@ import org.testng.annotations.Test;
 public class TestClass extends BaseTest{
 	
 	WebDriver driver;
-	@Test(dataProvider="ExcelFileRedaer")
+	@Test(dataProvider="ExcelFileRedaer", retryAnalyzer = RetryAnalyzer.class)
 	public void positiveFlow(String Uname, String password) throws InterruptedException, IOException
 	{
 		

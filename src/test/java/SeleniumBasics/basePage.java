@@ -91,7 +91,7 @@ public class basePage {
 	List<WebElement> loginSucc=driver.findElements(By.cssSelector("button.op-avatar"));
 	if(loginSucc.size()>0)
 	{
-		System.out.println("login successfull");
+		System.out.println("login successful");
 		
 	}
 	System.out.println(loginSucc.size());	
@@ -103,12 +103,17 @@ public class basePage {
 	
 	public List<HashMap<String, String>> JsonFileReader(String filepath) throws IOException, ParseException
 	{
-	/*	FileReader reader=new FileReader(filepath);
-		String JSONFile=reader.toString();*/
+		FileReader reader=new FileReader(filepath);
+		String JSONFile=reader.toString();
 		
-		File file=new File(filepath);
+		JSONParser parser=new JSONParser();
+		Object JavaObject1=parser.parse(reader);
+		System.out.println("JavaObject is: " +JavaObject1);
 		
-		FileInputStream JSONFile=new FileInputStream(file.toString());
+	/*	File file=new File(filepath);
+		
+		FileInputStream JSONFile=new FileInputStream(file.toString());*/
+		
 		
 		System.out.println("JSONFile: "+JSONFile);
 
@@ -125,7 +130,7 @@ public class basePage {
 		
 		ObjectMapper maper=new ObjectMapper();
 		TypeReference<List<HashMap<String, String>>> typeRef=new TypeReference<List<HashMap<String,String>>>(){};
-		List<HashMap<String,String>> map=maper.readValue(JSONFile, typeRef);
+		List<HashMap<String,String>> map=maper.readValue(JavaObject1.toString(), typeRef);
 		return map;
 	}
 

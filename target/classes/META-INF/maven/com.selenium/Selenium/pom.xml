@@ -29,7 +29,7 @@
     <dependency>
     <groupId>org.seleniumhq.selenium</groupId>
     <artifactId>selenium-java</artifactId>
-    <version>4.11.0</version>
+    <version>4.22.0</version>
 </dependency>
 
   <!-- TestNG dependences -->
@@ -144,8 +144,26 @@
     <version>5.0.9</version>
 </dependency>
     
+<!-- https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-api -->
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-api</artifactId>
+    <version>2.23.1</version>
+</dependency>
+
+<!-- https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core -->
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-core</artifactId>
+    <version>2.23.1</version>
+</dependency>
     
-    
+ <dependency>
+    <groupId>com.epam.reportportal</groupId>
+    <artifactId>logger-java-log4j</artifactId>
+    <version>5.2.2</version>
+    <scope>test</scope>
+</dependency>
   </dependencies>
   
   <profiles>
@@ -205,13 +223,16 @@
         <plugin>
           <artifactId>maven-compiler-plugin</artifactId>
           <version>3.13.0</version>
+           <configuration>
+          <release>14</release>
+        </configuration>
         </plugin>
         <plugin>
           <artifactId>maven-surefire-plugin</artifactId>
            <version>3.0.0-M9</version>
           <configuration>
           <suiteXmlFiles>
-        <!--    <suiteXmlFile>testng.xml</suiteXmlFile> -->
+          <!--  <suiteXmlFile>testng.xml</suiteXmlFile> -->
             <suiteXmlFile>${suiteXmlFile}</suiteXmlFile> 
           </suiteXmlFiles>
           <parallel>methods</parallel> 

@@ -3,13 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="BDDCucumberPOMwithConcurrentHashMap.testRunner.Runner">
+      <class name="SeleniumBasics.SVG_Element">
         <methods>
-          <include name="setUpClass"/>
-          <include name="runScenario" invocation-numbers="0"/>
-          <include name="tearDownClass"/>
+          <include name="test"/>
         </methods>
-      </class> <!-- BDDCucumberPOMwithConcurrentHashMap.testRunner.Runner -->
+      </class> <!-- SeleniumBasics.SVG_Element -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
