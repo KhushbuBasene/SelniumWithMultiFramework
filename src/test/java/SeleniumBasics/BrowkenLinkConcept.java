@@ -3,8 +3,8 @@ package SeleniumBasics;
 import java.io.IOException;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
+import java.net.URI;
 import java.net.URL;
-import java.net.URLConnection;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
@@ -17,33 +17,76 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.remote.CapabilityType;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.testng.Assert;
+import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
-import io.restassured.specification.RequestSpecification;
 
 //import io.github.bonigarcia.wdm.WebDriverManager;
 
-public class BrowkenLinkConcept {
+public class BrowkenLinkConcept extends basePage{
 	public static  ThreadLocal<WebDriver> threadLocalDriver = new ThreadLocal<>();
-
-	public static void main(String[] args) throws IOException, MalformedURLException {
+	
+	//@Test
+	public void BrokenLinkViaRestAssured()
+	{
+	/*	Workflow
+		Open webpage
+		Collect all <a> tags
+		Get href
+		REST Assured sends request
+		Validate HTTP response status */
 		
-	/*	ChromeOptions opt=new ChromeOptions();
+		driver.get("https://demoqa.com/broken");
+		
+		List<WebElement> anchorTab=driver.findElements(By.xpath("//a"));
+		
+		ArrayList list=new ArrayList();
+		
+		for(int i=0;i<anchorTab.size();i++)
+		{
+			list.add(anchorTab.get(i).getAttribute("href"));
+			
+		}
+		System.out.println("size of href on page is: "+list.size());
+		
+		for(int j=0;j<list.size();j++)
+		{
+		
+		Response res=RestAssured.given().when().get(list.get(j).toString());
+		
+		System.out.println("response status code is: "+res.getStatusCode());
+		
+		if(res.getStatusCode()>400)
+		{
+			System.out.println("bokennlink with: " +res.getStatusCode() + " is: " +list.get(j));
+		}
+		}
+		
+	}	
+	
+	
+	
+	
+	@Test
+	public void HttpURLConnectionMethod()throws IOException, MalformedURLException {
+		
+		ChromeOptions opt=new ChromeOptions();
 		opt.addArguments("disable-infobars");
 		opt.addArguments("--remote-allow-origins=*");
 		opt.setCapability(CapabilityType.ACCEPT_INSECURE_CERTS, true);
 		opt.addArguments("ignore-certificate-errors");
-	//	WebDriverManager.chromedriver().setup();
 		
 		WebDriver driver=new ChromeDriver(opt);
 		
-		driver.get("https://rahulshettyacademy.com/AutomationPractice/");
+	//	driver.get("https://rahulshettyacademy.com/AutomationPractice/");
+
+		driver.get("https://demoqa.com/broken");
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		
-		//step 1 to fetch all linkes of webpage
+		//step 1 to fetch all links of webpage
 		
 		List<WebElement> links=driver.findElements(By.xpath("//a[@href]"));
 		
@@ -62,9 +105,10 @@ public class BrowkenLinkConcept {
 				Assert.assertTrue(false);
 			}
 		
-		}*/
+		}
+	
 		
-		brokenImage();
+	//	brokenImage();
 		
 		
 		int a=123675432;
@@ -78,7 +122,7 @@ public class BrowkenLinkConcept {
 	System.out.println("sum of first and last digit is: "+d2);
 	}
 		
-		public static void brokenImage()
+		public static void brokenImageRestAssued()
 		{
 			
 		//	WebDriverManager.chromedriver().setup();

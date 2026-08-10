@@ -1,0 +1,6 @@
+2026-05-28 18:17:56 INFO  SeleniumBasics.basePage - Title of page is: Practice Page
+2026-05-31 08:42:01 INFO  TestNG.DataProviderConcept_JsonReadViaHashMap - Title of page is: Practice Page
+2026-05-31 16:08:20 INFO  SeleniumBasics.ThreadLocalConcept - Title of page is: Practice Page
+2026-06-10 09:56:14 INFO  PageObjectModel.HomePage - no of products available are: 3
+2026-06-10 09:56:22 INFO  PageObjectModel.HomePage - no of products available are: 3
+2026-06-10 09:56:29 INFO  PageObjectModel.HomePage - no of products available are: 3

@@ -2,8 +2,8 @@ package JavaBrushUpPart1;
 
 public class static_sequence {
 
-	static int i;
-	static int j;
+		static int i;
+		static int j;
 
 	static {
 
@@ -57,15 +57,24 @@ class child extends static_sequence {
 		int l = i + k;
 		System.out.println("value of l is: " + l);
 		System.out.println("inside static method of child class");
-
 	}
-
+	static void sum()
+	{
+		int a=0; int b=0;;
+		int i=a+ b;
+		//show();
+	}
+	void show()
+	{
+		System.out.println("inside show");
+	}
 	public static void main(String[] args) {
 
 		add();
 		// System.out.println(static_sequence.i);
 
 	}
+	
 }
 
 //we can call static and non-static variables inside non-static method
@@ -83,12 +92,6 @@ class classObject {
 	{
 		System.out.println(i+" "+j+" "+name);		
 	}
-	
-	/*static void sum()
-	{
-		System.out.println(i+" "+j+" "+name);	
-	}*/
-	
 
 	static void sum(classObject clss)
 	{

@@ -7,20 +7,17 @@ import org.openqa.selenium.chrome.ChromeOptions;
 //import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class HeadlessBrowserConcept {
+	
 	public static void main(String[] args)
 	{
 		
-	//	WebDriverManager.chromedriver().setup();
-		
-		ChromeOptions options=new ChromeOptions();
+    	ChromeOptions options=new ChromeOptions();
 	//	options.setHeadless(true);//or
 		options.addArguments("--headless");
 		
 		WebDriver driver=new ChromeDriver(options);
 		driver.get("https://www.google.com");
 		System.out.println("Title of page is: "+driver.getTitle());
-		
-		
 		
 	}
 

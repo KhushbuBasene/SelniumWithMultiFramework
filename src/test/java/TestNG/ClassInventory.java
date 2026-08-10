@@ -1,5 +1,6 @@
 package TestNG;
 
+import org.testng.Assert;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
@@ -22,6 +23,14 @@ public class ClassInventory {
 	public void InventoryCreateNewInventory()
 	{
 		System.out.println("2. Inventory-->Create new Inventory");
+	}
+	
+
+	@Test
+	public void flakyTest()
+	{
+		System.out.println("Inventory-->flakyTest");
+		Assert.assertTrue(false);
 	}
 	@Test(groups="Regression")
 	public void InventoryFetchInventory()

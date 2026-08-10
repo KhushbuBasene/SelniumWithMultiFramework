@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="SeleniumBasics.SVG_Element">
+      <class name="SeleniumBasics.WindowHandlesConcept">
         <methods>
-          <include name="test"/>
+          <include name="openWithGetTitle"/>
         </methods>
-      </class> <!-- SeleniumBasics.SVG_Element -->
+      </class> <!-- SeleniumBasics.WindowHandlesConcept -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

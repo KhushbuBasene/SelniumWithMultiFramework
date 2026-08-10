@@ -49,7 +49,7 @@ public class ExcelReadConcept {
 	public Object[][] data() throws IOException
 	{
 		
-		Object[][] arr1=ExcelReader("C:\\Users\\khushbu_basene\\OneDrive - SintecMedia Ltd\\Desktop\\TestDataExcel.xlsx");
+		Object[][] arr1=ExcelReader(System.getProperty("user.dir")+"\\TestDataExcel.xlsx");
 	return arr1;
 	
 	}
@@ -57,7 +57,6 @@ public class ExcelReadConcept {
 	public void test(String username, String password)
 	{
 		
-	//	WebDriverManager.chromedriver().setup();
 		ChromeOptions options = new ChromeOptions();
 		options.addArguments("--remote-allow-origins=*");
 		WebDriver driver=new ChromeDriver(options);

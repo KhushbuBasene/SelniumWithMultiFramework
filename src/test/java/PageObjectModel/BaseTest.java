@@ -32,7 +32,9 @@ import com.fasterxml.jackson.databind.JsonMappingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import Utils.ExcelUtils;
+import io.cucumber.java.After;
 //import io.github.bonigarcia.wdm.WebDriverManager;
+import io.cucumber.java.Scenario;
 
 public class BaseTest extends ExcelUtils {
 	
@@ -42,7 +44,7 @@ public class BaseTest extends ExcelUtils {
 	{
 		Properties prop=new Properties();
 		FileReader reder=new FileReader(System.getProperty("user.dir")+"\\src\\test\\java\\PageObjectModel\\property.properties");
-		// FileInputStream str=new FileInputStream("path"); this will alos work, as load is expectiong FileReader as well InputStream
+		// FileInputStream str=new FileInputStream("path"); this will alos work, as load is expecting FileReader as well InputStream
 		prop.load(reder);
 		//passing values from jenkins/ cmd directly
 		String Browser=System.getProperty("browser")!=null ? System.getProperty("browser") :prop.getProperty("browser");
@@ -129,4 +131,20 @@ public class BaseTest extends ExcelUtils {
 		return System.getProperty("user.dir")+"//screenshots//"+ testcasename + ".png";
 		
 	}
+	
+	/*@After
+	public void tearDown(Scenario scenario) {
+
+	    if(scenario.isFailed()) {
+
+	        byte[] screenshot =
+	            ((TakesScreenshot)driver)
+	            .getScreenshotAs(OutputType.BYTES);
+
+	        scenario.attach(
+	            screenshot,
+	            "image/png",
+	            "Failure Screenshot");
+	    }
+	} */
 }

@@ -84,7 +84,23 @@ public class String_Object {
 		System.out.println(i +" " +j);
 		System.out.println(str.substring(i+1,j-1));
 		
+		/*Employee e1 = new Employee(101, "John");
+		Employee e2 = new Employee(101, "John");
+
+		System.out.println(e1.equals(e2));   --->false
+		Because the default equals() method from Object compares memory addresses, not object data.
 		
+		Can == compare Strings?
+
+		Yes, but it compares references, not the text.
+		String s1 = new String("ABC");
+		String s2 = new String("ABC");
+
+		System.out.println(s1 == s2);   ---->false
+		
+		equals-->compares Text
+		
+		System.out.println(s1.equals(s2)); ----->true */
 		
 	}
 

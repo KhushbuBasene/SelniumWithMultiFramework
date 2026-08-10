@@ -16,7 +16,6 @@ public class CheckBoxConcept {
 	public static void main(String[] args) {
 		//to select Senior citizen checkbox and validate if it checked or not
 		
-	//	WebDriverManager.chromedriver().setup();
 		WebDriver driver=new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		driver.get("https://rahulshettyacademy.com/dropdownsPractise/");
@@ -24,12 +23,15 @@ public class CheckBoxConcept {
 		
 		WebElement senoirCheckbox=driver.findElement(By.xpath("//*[contains(@id,'SeniorCitizenDiscount')]"));
 		Assert.assertFalse(senoirCheckbox.isSelected());
+		senoirCheckbox.isDisplayed();
+		senoirCheckbox.isEnabled();
+		senoirCheckbox.isSelected();
 		
 		senoirCheckbox.click();
 		
 		Assert.assertTrue(senoirCheckbox.isSelected());
 	
-		//To check no of checkbox and resp names
+		//To check no of checkbox and respective names
 		
 		List<WebElement> checkbox=driver.findElements(By.xpath("//*[@id='discount-checkbox']//input"));
 		Assert.assertEquals(checkbox.size(), 5);

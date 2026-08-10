@@ -24,7 +24,7 @@ public class FileUpload {
 	//	WebDriverManager.chromedriver().setup();
 		WebDriver driver= new ChromeDriver();
 		driver.manage().window().maximize();
-		driver.get("https://demo.guru99.com/test/upload/");
+		driver.get("https://rahulshettyacademy.com/upload-download-test/index.html");
 		Thread.sleep(2000);
 		JavascriptExecutor js=(JavascriptExecutor) driver;
 		js.executeScript("arguments[0].click();", driver.findElement(By.xpath("//*[@type='file']")));

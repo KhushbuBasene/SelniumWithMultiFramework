@@ -96,7 +96,7 @@ public class Prog {
 				map.put(i, 1);
 			}
 		}
-		System.out.println(map);
+		System.out.println("map: " +map);
 		//
 		int []nums = {1,1,0,1,1,1};
 		int temp=0;//1

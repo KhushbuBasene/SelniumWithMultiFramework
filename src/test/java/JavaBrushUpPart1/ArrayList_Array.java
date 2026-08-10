@@ -12,6 +12,18 @@ public class ArrayList_Array {
 		//collection of diff. data types
 		//Dynamic in size
 		
+		String a[]= {"khushbu","pravin"};
+		//to check if array has Pravik
+		
+		for(int i=0;i<a.length;i++)
+		{
+			if(a[i].contains("pravik"))
+				System.out.println("true");
+			else
+				System.out.println("false");
+		}
+	
+		
 		ArrayList<String> ar=new ArrayList<String>();
 		
 		ar.add("khushbu");
@@ -19,6 +31,20 @@ public class ArrayList_Array {
 		ar.add("pravik");
 		
 		System.out.println(ar.contains("pravik"));
+		System.out.println(ar.get(0));
+		System.out.println("size of arrayList is: "+ar.size());
+		System.out.println(ar.indexOf("khushbu"));
+		ar.remove(1);
+		
+		System.out.println(ar);
+		System.out.println(ar.removeAll(ar));
+		System.out.println(ar);
+		System.out.println(ar.indexOf("pravik"));
+		System.out.println("size of arrayList is: "+ar.size());
+		ar.add("pravik");
+		
+		//Note: We can direct access contains method to check the presence of object using Arraylist
+		//whereas via Array we have to iterate it using for loop followed by If condition
 		
 		//to retrive the data
 		
@@ -52,7 +78,8 @@ public class ArrayList_Array {
 			
 		}
 		
-
+		//Array: length
+		//ArrayList: size()
 	}
 
 }

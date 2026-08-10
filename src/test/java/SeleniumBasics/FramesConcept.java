@@ -14,8 +14,30 @@ public class FramesConcept {
 
 	public static void main(String[] args) {
 
+		WebDriver driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+		driver.get("https://the-internet.herokuapp.com/iframe");
+		driver.manage().window().maximize();
 		
-	//	WebDriverManager.chromedriver().setup();
+		driver.switchTo().frame("mce_0_ifr");     		//by Id
+		System.out.println(driver.findElement(By.xpath("//*[@id='tinymce']")).getText());
+		driver.switchTo().defaultContent();
+		
+		driver.switchTo().frame(0);     				//by Index
+		System.out.println(driver.findElement(By.xpath("//*[@id='tinymce']")).getText());
+		driver.switchTo().defaultContent();
+		
+		WebElement Iframe=driver.findElement(By.tagName("iframe"));
+		driver.switchTo().frame(Iframe);     			//by TagName
+		System.out.println(driver.findElement(By.xpath("//*[@id='tinymce']")).getText());
+		driver.switchTo().defaultContent();             //switching to parent window
+		
+		//To find number of frame inside DOM
+		System.out.println(driver.findElements(By.tagName("iframe")).size());
+		
+	}
+	public static void test()
+	{
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		driver.get("https://jqueryui.com/droppable/");
@@ -35,7 +57,6 @@ public class FramesConcept {
 		driver.switchTo().defaultContent();
 		
 		driver.findElement(By.xpath("//*[text()='Accept']")).click();
-
 	}
 
 }

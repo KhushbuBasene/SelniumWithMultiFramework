@@ -65,13 +65,13 @@ class assessment extends newTest
 	public static void main(String[] args)
 	{
 		newTest t=new assessment();
-		System.out.println(t.i);
+		System.out.println(t.i); //10
 		
 		assessment t1=new assessment();
-		System.out.println(t1.i);
+		System.out.println(t1.i);//20
 		
 		newTest t2=new newTest();
-		System.out.println(t2.i);
+		System.out.println(t2.i);//10
 	}
 }
 
@@ -90,7 +90,7 @@ class parentDemo{
 	public static void main(String[] args)
 	{ 
 		parentDemo d=new parentDemo();
-		d.getData(0, "abc");
+		d.getData(0, "abc");//inside 3
 	}
 	
 
@@ -108,10 +108,10 @@ class childDemo extends parentDemo{
 	
 
 childDemo cd = new childDemo();
-cd.getData(0,"xyz"); 
+cd.getData(0,"xyz"); //inside 33
 
 parentDemo cd1 = new childDemo();
-cd1.getData(0,"xyz");	
+cd1.getData(0,"xyz"); //inside 33	
 	}
 }
 

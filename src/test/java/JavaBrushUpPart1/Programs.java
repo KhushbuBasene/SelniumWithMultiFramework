@@ -6,6 +6,25 @@ import java.util.HashSet;
 
 public class Programs {
 	
+	public static void main(String[] args)
+	{
+		outPutOfProgram();
+		 String s1="foxhole";
+	    	String s2="lefoxho";
+		ReverseByAppend();
+		System.out.println(explainLogic(s1,s2));
+		append();
+		appendTwo();
+		FindEvenOddNumber();
+		ArrayHasMultiple2();
+		FirstAndLastElementOfArray();
+		TotalNoOfElementOfArray();
+		SumOfElementOfArray();
+		NumberArrayInReverseOrder();
+		PrintCharactersOfString();
+		ReverseString();	
+		printUniqueNoFromArray();
+    }
 	
 	public static void FindEvenOddNumber()
 	{
@@ -352,25 +371,7 @@ public class Programs {
 	    	 
 	    }
 	   
-	public static void main(String[] args)
-	{
-		outPutOfProgram();
-		 String s1="foxhole";
-	    	String s2="lefoxho";
-		ReverseByAppend();
-		System.out.println(explainLogic(s1,s2));
-		append();
-		appendTwo();
-		FindEvenOddNumber();
-		ArrayHasMultiple2();
-		FirstAndLastElementOfArray();
-		TotalNoOfElementOfArray();
-		SumOfElementOfArray();
-		NumberArrayInReverseOrder();
-		PrintCharactersOfString();
-		ReverseString();	
-		printUniqueNoFromArray();
-    }
+
 	
 		
 		

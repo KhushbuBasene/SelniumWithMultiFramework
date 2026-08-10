@@ -1,13 +1,15 @@
 package com.selenium.SeleniumCDP;
-import org.openqa.selenium.HasAuthentication;
-import org.openqa.selenium.UsernameAndPassword;
-import org.openqa.selenium.chrome.ChromeDriver;
 import java.net.URI;
 import java.util.function.Predicate;
 
-public class BasicAuthentication {
+import org.openqa.selenium.HasAuthentication;
+import org.openqa.selenium.UsernameAndPassword;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
 
-	public static void main(String[] args) {
+public class BasicAuthentication {
+	@Test
+	public void usingPredicate() {
 	
 		
 		ChromeDriver driver = new ChromeDriver();
@@ -25,12 +27,13 @@ public class BasicAuthentication {
 		String userName="foo";
 		String password="bar";
 		String url ="http://" + userName + ":" +password+ "@httpbin.org/basic-auth/foo/bar";
-	//	url = “https://” + username + “:” + password + “@” + domain;
+		//	url = “https://” + username + “:” + password + “@” + domain;
 		driver.get(url);
 	
 		
 		   
 		
 	}
+	
 
 }

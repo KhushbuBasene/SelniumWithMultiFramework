@@ -1,26 +1,20 @@
 package SeleniumBasics;
-import java.io.File;
-import java.io.FileInputStream;
 import java.io.FileReader;
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import java.util.HashMap;
 import java.util.List;
 
-import org.apache.commons.io.FileUtils;
-import org.json.simple.JSONArray;
-import org.json.simple.JSONObject;
+//import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.json.simple.parser.JSONParser;
 import org.json.simple.parser.ParseException;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.remote.RemoteWebDriver;
-import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-import org.testng.annotations.DataProvider;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -29,8 +23,9 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class basePage {
 	public static WebDriver driver;
-
-	public static void main(String[] args) throws Exception {
+	
+	@Test
+	public void setUp() throws Exception {
 	
 		/**ChromeDriver is  class
 		 * below we are creating an object of CDriver class to access the methods available under CDriver class
@@ -52,52 +47,59 @@ public class basePage {
 	//	RemoteWebDriver remoteWebDriver=new ChromeDriver();
 		
 		/**selenium 3 version*/
-//		System.setProperty(null, null);
-//		WebDriver driver1=new ChromeDriver();
+	//	System.setProperty(null, null);
+	//	WebDriver driver1=new ChromeDriver();
 		
 		/**WebDriverManager 4.0 version*/
-	//		WebDriverManager.chromedriver().setup(); 
-    //		WebDriver driver2=new ChromeDriver();
+	//	WebDriverManager.chromedriver().setup(); 
+    //	WebDriver driver2=new ChromeDriver();
 		
 		/**WebDriverManager 5.0 version*/
 	//	WebDriverManager.chromedriver().setup();
+		
+		Logger log=LogManager.getLogger(this.getClass());
+		
 		driver=new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));//it will be applicable for all the webelement
 		driver.get("http://google.com"); //it will wait till all the elements of page get loaded
 		driver.navigate().to("https://rahulshettyacademy.com/AutomationPractice/");
 		System.out.println("Title of page is: "+driver.getTitle());
+		log.info("Title of page is: "+driver.getTitle());
+		
 		driver.navigate().back();
 		System.out.println("Title of page is: "+driver.getTitle());
+		
 		driver.navigate().forward();
 		System.out.println("Title of page is: " +driver.getTitle());
+		
 		System.out.println("Current URL of page is: " +driver.getCurrentUrl());
 		Thread.sleep(10000);
 		
 		System.out.println("Title of page is: "+driver.getTitle());
 		System.out.println("souce page is: "+driver.getPageSource());
 	//	WebElement id=driver.findElement(By.id("idToken1"));
-	WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(30));
-/**		wait.until(ExpectedConditions.visibilityOf(driver.findElement(By.cssSelector("h1.text-center"))));*/
 		
-/**		
-		driver.findElement(By.id("idToken1")).sendKeys("SupportDev@sincdev.com");
+		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(30));
+	/**	wait.until(ExpectedConditions.visibilityOf(driver.findElement(By.cssSelector("h1.text-center"))));*/
+		
+    /** driver.findElement(By.id("idToken1")).sendKeys("SupportDev@sincdev.com");
 		driver.findElement(By.name("callback_1")).sendKeys("Oper@t1ve");
 		driver.findElement(By.id("loginButton_0")).click();
 
-//	wait.until(ExpectedConditions.visibilityOf(driver.findElement(By.className("headerbar-logo"))));
+	//	wait.until(ExpectedConditions.visibilityOf(driver.findElement(By.className("headerbar-logo"))));
 		Thread.sleep(20000);
 		System.out.println(driver.getTitle());
-//	List<WebElement> loginSucc=driver.findElements(By.xpath("//*[@class='op-avatar']"));
-	List<WebElement> loginSucc=driver.findElements(By.cssSelector("button.op-avatar"));
-	if(loginSucc.size()>0)
-	{
-		System.out.println("login successful");
+	//	List<WebElement> loginSucc=driver.findElements(By.xpath("//*[@class='op-avatar']"));
+		List<WebElement> loginSucc=driver.findElements(By.cssSelector("button.op-avatar"));
+		if(loginSucc.size()>0)
+		{
+			System.out.println("login successful");
+			
+		}
+		System.out.println(loginSucc.size());	
 		
-	}
-	System.out.println(loginSucc.size());	
-	
-	*/
-	//driver.close();
+		*/
+		//driver.close();
 	}
 	
 	
@@ -132,6 +134,14 @@ public class basePage {
 		TypeReference<List<HashMap<String, String>>> typeRef=new TypeReference<List<HashMap<String,String>>>(){};
 		List<HashMap<String,String>> map=maper.readValue(JavaObject1.toString(), typeRef);
 		return map;
+	}
+	
+	@BeforeTest
+	public void driverInstallation()
+	{
+		driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3000));
 	}
 
 		

@@ -4,8 +4,8 @@
   <test thread-count="5" name="AOS_Product_And_Sales">
 
     <classes>
-      <class name="TestNG.ClassProduct"/>
-      <class name="TestNG.ClassSales"/>
+  <!--    <class name="TestNG.ClassProduct"/>
+      <class name="TestNG.ClassSales"/> -->
     </classes>
   </test> <!-- Test -->
   

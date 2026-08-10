@@ -29,8 +29,7 @@ public class ReUseableMethods {
 		
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(10));
 		wait.until(ExpectedConditions.visibilityOfElementLocated(findBy));
-		
-		
+			
 	}
 	
 	public void ScollIntoViewElement(WebElement CheckOutButton)

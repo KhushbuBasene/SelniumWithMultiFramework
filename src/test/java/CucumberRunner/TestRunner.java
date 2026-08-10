@@ -15,7 +15,7 @@ import io.cucumber.testng.CucumberOptions;
 //in case of plane cucumber report not for extent report etc
 @CucumberOptions(features="src/test/java/CucumberFeatureFile",
 glue="CucumberStepDefinition",
-//tags="@tag1",
+tags="@AddPlaceRegression",
 plugin= {"pretty",
 		"html:target/cucumber.html",
 		"timeline:test-output-thread/",

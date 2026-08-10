@@ -41,6 +41,24 @@ public class HomePage extends ReUseableMethods{
 	@FindBy(xpath="//*[text()=' Add To Cart']")
 	List<WebElement> AddToCart;
 	
+	//@FindBy(className="btn btn-custom")
+	//List<WebElement> ListOfModules;
+	
+	@FindBy(xpath="//*[@class='btn btn-custom']")
+	List<WebElement> ListOfModules;
+	
+	//to find the list of modules under home page
+	public List<String> listOfModules()
+	{
+		
+		List<String> list=new ArrayList<String>();
+		for(WebElement i: ListOfModules)
+		{
+			System.out.println(i.getText().trim());
+		  list.add(i.getText().trim());
+		}
+		return list;
+	}
 	//to find no of product
 	public void toFindNumberOfProduct()
 	{
@@ -64,6 +82,7 @@ public class HomePage extends ReUseableMethods{
 			}
 		}
 	System.out.println("Product name under Home page is: "+arrayList);
+	
 	}
 
 	
